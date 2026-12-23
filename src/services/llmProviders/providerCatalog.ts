@@ -35,6 +35,7 @@ export const ZAI_CODING_MODELS: ProviderModelDefinition[] = [
 
 export const MINIMAX_TEXT_MODELS: ProviderModelDefinition[] = [
   { id: 'MiniMax-M3', displayName: 'MiniMax M3' },
+  { id: 'MiniMax-M4', displayName: 'MiniMax M4' },
   { id: 'MiniMax-M2.7', displayName: 'MiniMax M2.7' },
   { id: 'MiniMax-M2.7-highspeed', displayName: 'MiniMax M2.7 Highspeed' },
   { id: 'MiniMax-M2.5', displayName: 'MiniMax M2.5' },

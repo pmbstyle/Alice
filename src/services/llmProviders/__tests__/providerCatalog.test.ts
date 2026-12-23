@@ -31,12 +31,14 @@ describe('providerCatalog', () => {
       getStaticModelsForProvider('minimax').map(model => model.id)
     ).toEqual([
       'MiniMax-M3',
+      'MiniMax-M4',
       'MiniMax-M2.7',
       'MiniMax-M2.7-highspeed',
       'MiniMax-M2.5',
       'MiniMax-M2.5-highspeed',
     ])
     expect(MINIMAX_TEXT_MODELS[0]?.displayName).toBe('MiniMax M3')
+    expect(getSafeProviderModel('minimax', 'MiniMax-M4')).toBe('MiniMax-M4')
   })
 
   it('falls back to the MiniMax default for non-MiniMax model ids', () => {

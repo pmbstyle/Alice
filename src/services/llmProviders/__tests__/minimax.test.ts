@@ -13,6 +13,7 @@ describe('MiniMax model listing', () => {
       status: 200,
       data: {
         data: [
+          { id: 'MiniMax-M4' },
           { id: 'MiniMax-M2.7' },
           { id: 'MiniMax-M2.5' },
           { id: 'unrelated-model' },
@@ -33,6 +34,7 @@ describe('MiniMax model listing', () => {
     expect(models.map(model => model.id)).toEqual([
       'MiniMax-M2.5',
       'MiniMax-M2.7',
+      'MiniMax-M4',
     ])
     expect(request).toHaveBeenCalledWith(
       expect.objectContaining({
